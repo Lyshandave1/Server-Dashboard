@@ -12,6 +12,7 @@ header("Referrer-Policy: strict-origin-when-cross-origin");
 header("Strict-Transport-Security: max-age=31536000; includeSubDomains; preload");
 
 // --- Session Hardening ---
+session_name('MonitorUltra_Session');
 $is_https = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on');
 ini_set('session.cookie_httponly', 1);
 if ($is_https) ini_set('session.cookie_secure', 1);

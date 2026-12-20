@@ -340,7 +340,7 @@ function updateUptimeRing() {
 // ── Metrics Data Fetching ───────────────────────────────────────────
 async function updateMetrics() {
   try {
-    const response = await fetch('api.php');
+    const response = await fetch('api.php?v=' + Date.now());
     if (!response.ok) throw new Error('API request failed');
     
     const data = await response.json();
